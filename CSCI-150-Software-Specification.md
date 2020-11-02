@@ -1,5 +1,5 @@
-# Food Truck Hunter Project
----
+# Food Truck Hunter Project   
+## Contents
 1. [Introduction]    
 2. [Description]   
 3. [Requirements]  
@@ -35,19 +35,9 @@ This component is crucial as it handles the authentication of the client and use
 #### 2.1.3 The Database
 The database used for this project is Google Cloud Firestore, which is a NoSQL database. The database contains data such as users and vendors information, user’s favorite food trucks, vendor’s week schedule, vendor’s food menus, and vendor’s locations coordinates. Data is queried directly by the client and to protect the documents from being tampered by users and vendors each collection is protected by its own rules to protect the documents. Thus, users and vendors can only modify their data.  
 
-An example of the Users Collection
-* Users (Collections)
-  * 9jl3eDTSgRT3SQojjboy (Document)
-    * email: [bbob@email.com](#)
-    * favorites: [Chicken Shack, Maria's Taco, Mediterranean Wrap]
-    * first_name: Billy
-    * id: 32401203;
-    * last_name: Bob
-    * phone: 5593001001
-    * profile_img: ./img12.jpg
-    * reivew_count: 5
-    * status: basic
-  * 2te3eFdhGeY2WP3ipTqw (Document)
+An example of the Users collection:
+* Users
+  * 2te3eFdhGeY2WP3ipTqw
     * email: [bobthebuilder@email.com](#)
     * favorites: [Buck Wild Wings]
     * first_name: Bob
@@ -58,9 +48,36 @@ An example of the Users Collection
     * reivew_count: 1
     * status: basic
 
-### 2.2 Users
+An example of the Trucks collection:
+* Trucks
+  * fFwED3aR2Rmp0tsin9oP
+    * business_license: 123a31b
+    * email: [support@buckwildwings.com](#)
+    * cuisine: [american]
+    * hours: [11002200, 11002200, 11002200, 11002200, 11002200, 11002200, 11002200]
+    * id: 12031433
+    * locations: [[36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W]
+]
+    * name: buck wild wings
+    * owner_id: 12302123
+    * owner_name: dan willy
+    * phone: 5592221111
+    * profile_img: ./img12.jpg
+    * rating: 4.3
+    * total_reviews: 5
 
-### 2.3 Vendors
+An example of the Reviews collection:
+* Reviews
+  * GeW3Dw312RWpBmsineo4
+    * comment: "wings were great!"
+    * helpfulness: {good:0, not_good:0}
+    * rating: 4.0
+    * reviewer_id: 12301230
+    * review_name: diana m.
+    * truck_id: 12031433
+
+### 2.2 Users
+This application has two types of user. One is the user that interact with the client application to performs searching, rating, saving, and requesting food trucks. The second type of user is a vendor. Vendor use the application to update their weekly hours and location, add and modify their menu, and reply to user's review.
 
 ## 3. Requirements
 
