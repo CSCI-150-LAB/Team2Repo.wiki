@@ -1,11 +1,11 @@
 # Food Truck Hunter Project
 ---
-[1. Introduction](#1-introduction)
-[2. Description](#2-description)
-[3. Requirements](#3-requirements)
-  [3.1 UI Requirements]()
-[4. Prioritization](#4-prioritization)
-[5. Diagrams](#5-diagrams)
+[1. Introduction](#1-introduction)   
+[2. Description](#2-description)   
+[3. Requirements](#3-requirements)   
+  [3.1 UI Requirements]()   
+[4. Prioritization](#4-prioritization)   
+[5. Diagrams](#5-diagrams)   
 
 ## 1. Introduction
 ### 1.1 Objective
