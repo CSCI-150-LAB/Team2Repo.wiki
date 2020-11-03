@@ -63,6 +63,8 @@ An example of the Trucks collection:
     * owner_name: dan willy
     * phone: 5592221111
     * profile_img: ./img12.jpg
+    * menu_imgs: ./img113.jpg, ./img114.jpg
+    * food_imgs: ./img115.jpg, ./img116.jpg, ./img117.jpg
     * rating: 4.3
     * total_reviews: 5
 
