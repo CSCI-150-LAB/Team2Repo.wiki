@@ -91,10 +91,20 @@ ID:UIR1
 
 ## 4. Prioritization
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+|      Week     |        mDeliverables               |
+| ------------- | ---------------------------------- |
+| September 21  | Sign Up/Sign In Screen and Firebase|
+| September 28  | Consumer Profile                   |
+| October 5     | Apple Map API                      |
+| October 12    | Consumer Profile                   |
+| October 19    |  Profile                   |
+| October 26    | Profile                   |
+| November 2    | Profile                   |
+| November 9    | Consumer Profile                   |
+| November 16   | Consumer Profile                   |
+| November 23   | Consumer Profile                   |
+
+
 
 ## 5. Diagrams
 
