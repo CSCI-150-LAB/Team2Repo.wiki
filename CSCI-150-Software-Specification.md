@@ -80,9 +80,14 @@ An example of the Reviews collection:
     * truck_id: 12031433
 
 ### 2.2 Users
-This application has two types of user. One is the user that interact with the client application to performs searching, rating, saving, and requesting food trucks. The second type of user is a vendor. Vendor use the application to update their weekly hours and location, add and modify their menu, and reply to user's review.
+This application has two types of user. One is the user that interact with the client application to performs searching, rating, saving, and requesting food trucks. The second type of user is a vendor. Vendor will use the application to update their weekly hours and location, add/modify their menu, upload photos of their food, and reply to user's review.
 
 ## 3. Requirements
+### 3.1 UI Requirements
+Login page, create user/vendor page, user landing page, vendor landing page etc.
+ID:UIR1
+**Login Window:**
+
 
 ## 4. Prioritization
 
