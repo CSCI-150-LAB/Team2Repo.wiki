@@ -84,9 +84,9 @@ This application has two types of user. One is the user that interact with the c
 
 ## 3. Requirements
 ### 3.1 UI Requirements
-Login page, create user/vendor page, user landing page, vendor landing page etc.
+*Login page, create user/vendor page, user landing page, vendor landing page etc.
 ID:UIR1
-**Login Window:**
+* **Login Window:**
 
 
 ## 4. Prioritization
