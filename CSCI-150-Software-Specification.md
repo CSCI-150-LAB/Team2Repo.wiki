@@ -91,18 +91,18 @@ ID:UIR1
 
 ## 4. Prioritization
 
-|      Week     |        mDeliverables               |
+|      Week     |         Deliverables               |
 | ------------- | ---------------------------------- |
 | September 21  | Sign Up/Sign In Screen and Firebase|
 | September 28  | Consumer Profile                   |
 | October 5     | Apple Map API                      |
-| October 12    | Consumer Profile                   |
-| October 19    |  Profile                   |
-| October 26    | Profile                   |
-| November 2    | Profile                   |
-| November 9    | Consumer Profile                   |
-| November 16   | Consumer Profile                   |
-| November 23   | Consumer Profile                   |
+| October 12    | Tabs with Settings, Maps and Favorites |
+| October 19    |  Redesign, Exploring Map Features, BackEnd    |
+| October 26    | User Sessions, Log Out Screen         |
+| November 2    | Vendor Landing Page       |
+| November 9    |  Review Foodtrucks                   |
+| November 16   | Implementing Menu                   |
+| November 23   | Finishing up on additional features                   |
 
 
 
