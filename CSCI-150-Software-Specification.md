@@ -1,11 +1,13 @@
 # Food Truck Hunter Project   
 ## Contents
-1. [Introduction]    
-2. [Description]   
-3. [Requirements]  
-  3.1 [UI Requirements]    
-4. [Prioritization]    
-5. [Diagrams]    
+1. [Introduction](#1-introduction)    
+2. [Description](#2-description)    
+3. [Requirements](#3-requirements)    
+  3.1 [UI Requirements](#3-1-ui-requirements)     
+  3.2 [Functional Requirements](#3-2-functional-requirements)     
+  3.3 [Non-functional Requirements](#3-3-non-functional-requirements)     
+4. [Prioritization](#4-prioritization)    
+5. [Diagrams](#5-diagrams)    
 
 ## 1. Introduction
 ### 1.1 Objective
@@ -18,7 +20,7 @@ The application will be used by two types of users, user and vendor. Both are re
 
 
 ### 1.3 Definitions, Acronyms, and Abbreviations     
-As described earlier, there are two types of users: user and vendor. When the word *users* (plural form of user) is referenced, it does not include vendors unless specified. For example, “both users” will refer to users and vendors. However, to avoid any confusion, the type of users will be referred to as user and vendor throughout the document. In addition, throughout the documentation, the word vendor and food truck will be used interchangeably.
+As described earlier, there are two types of users: customer and vendor. Throughout the documentation, the word vendor and food truck will be used interchangeably.
 
 ### 1.4 Overview
 The wiki provides the description of the application's scope. The descriptions are sectioned to help
@@ -28,44 +30,53 @@ The wiki provides the description of the application's scope. The descriptions a
 The product is composed of three main components: client, authentication, and database.
 
 #### 2.1.1 The Client
-The client is the application which the both user and vendor uses. The application could be downloaded from the App Store. The application will make direct API to Google Firebase Authentication and Firestore.  
+The client is the application which the both customer and vendor uses. With the  The application could be downloaded from the App Store. The application will make direct API to Google Firebase Authentication and Firestore.  
 
 #### 2.1.2 The Authentication
-This component is crucial as it handles the authentication of the client and users. Once the user is authenticated, the user is taken to their landing page.
+This component is crucial as it handles the authentication of the client and users. Once the user is authenticated using their email and password, the user will get access to their profile and functionalities of the application.
 
 #### 2.1.3 The Database
-The database used for this project is Google Cloud Firestore, which is a NoSQL database. The database contains data such as users and vendors information, user’s favorite food trucks, vendor’s week schedule, vendor’s food menus, and vendor’s locations coordinates. Data is queried directly by the client and to protect the documents from being tampered by users and vendors each collection is protected by its own rules to protect the documents. Thus, users and vendors can only modify their data.  
+The database used for this project is Google Cloud Firestore, which is a NoSQL database. The database contains data such as users and vendors information, user’s favorite food trucks, vendor’s week schedule, vendor’s food menus, and vendor’s locations coordinates. Data is queried directly by the client and to protect the documents from being tampered by users. Each collection is protected by its own rules to protect the documents. Thus, customers and vendors can only modify their data.  
 
 An example of the Users collection:
 * Users
   * 2te3eFdhGeY2WP3ipTqw
     * email: [bobthebuilder@email.com](#)
-    * favorites: [Buck Wild Wings]
-    * first_name: Bob
+    * favorites: [{truck_id: 43545454, truck_name: Buck Wild Wings}]
+    * first_name: bob
     * id: 32341239
-    * last_name: The Builder
-    * phone: 5593334444
+    * last_name: the builder
+    * phone_number: 5593334444
     * profile_img: ./img12.jpg
     * reivew_count: 1
     * status: basic
+    * type: customer
+  * 2te3eFdjk234sfFwql0F3
+    * business_license: 90248123
+    * email: [jameswilson@buckwildwing.com](#)
+    * first_name: james
+    * id: 12301230
+    * last_name: wilson
+    * phone_number: 5593330000
+    * profile_img: ./default.jpg
+    * truck_id: 43545454
+    * truck_name: "buck wild wings"
+    * type: vendor
 
 An example of the Trucks collection:
 * Trucks
   * fFwED3aR2Rmp0tsin9oP
-    * business_license: 123a31b
+    * closing_hour: 123a31b
     * email: [support@buckwildwings.com](#)
     * cuisine: [american]
-    * hours: [11002200, 11002200, 11002200, 11002200, 11002200, 11002200, 11002200]
     * id: 12031433
-    * locations: [[36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W], [36.852848° N, 119.770946° W]
-]
+    * locations: [36.852848° N, 119.770946° W]
+    * menu_ref: /Menus/2s42Fsqock31sd
     * name: buck wild wings
     * owner_id: 12302123
-    * owner_name: dan willy
+    * owner_name: james wilson
     * phone: 5592221111
     * profile_img: ./img12.jpg
-    * menu_imgs: ./img113.jpg, ./img114.jpg
-    * food_imgs: ./img115.jpg, ./img116.jpg, ./img117.jpg
     * rating: 4.3
     * total_reviews: 5
 
@@ -78,6 +89,12 @@ An example of the Reviews collection:
     * reviewer_id: 12301230
     * review_name: diana m.
     * truck_id: 12031433
+
+An example of the Menus collection:
+* Menus
+  * 2gHvXwvRlkZM0ZMlGi0y 
+    * menu: 
+    * truck_id:
 
 ### 2.2 Users
 This application has two types of user. One is the user that interact with the client application to performs searching, rating, saving, and requesting food trucks. The second type of user is a vendor. Vendor will use the application to update their weekly hours and location, add/modify their menu, upload photos of their food, and reply to user's review.
@@ -108,9 +125,3 @@ ID:UIR1
 
 ## 5. Diagrams
 
-[Introduction]: #1-introduction
-[Description]: #2-description
-[Requirements]: #3-requirements
-[UI Requirements]: #3-1-ui-requirements
-[Prioritization]: #4-prioritization
-[Diagrams]: #5-diagrams
