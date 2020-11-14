@@ -11,16 +11,16 @@
 
 ## 1. Introduction
 ### 1.1 Objective
-Food Truck Hunter is an IOS application aimed to help consumers and vendors find one another. This document contains a collection of requirements for the development of this application. These requirements will be beneficial for the software development and provides an outline of the overall project to keep the developers and clients on track. 
+Food Truck Hunter is an IOS application aimed to help customers and vendors find one another. This document contains a collection of requirements for the development of this application. These requirements will be beneficial for the software development and provides an outline of the overall project to keep the developers and clients on track. 
 
 ### 1.2 Scope
-This application serves to help individuals to find delicious food cooked in mobile kitchens and in return allow food trucks to gain new customers and feedback. The application provides many applicable tools that include a map with geo location of the customer and choices of food trucks near him/her. The user is also given an option to interact with the data as far as giving reviews, sharing favorites with others and connecting with vendors by easily navigating to it, accessing the menu, and communicating the business relationship. Food Truck Hunter will be free for everyone to download from the App Store giving an ability to a wider audience testing it, expanding the database and leaving a feedback improvement.
+This application serves to help individuals to find delicious food cooked in mobile kitchens and in return allow food trucks to gain new customers and feedback. The application provides many applicable tools that include a map with geo location of Food Trucks nearest to the customer and the ability to also see their closing time and food menu. The customer is also given an option to customize their data as far as adding certain food trucks to their favorites and being able to access their favorite food trucks quickly to give them a better experience. Food Truck Hunter will be free for everyone to download from the App Store giving an ability to a wider audience testing it, expanding the database and leaving a feedback improvement.
 
-The application will be used by two types of users, user and vendor. Both are required to create an account, which will allow them to access functionalities of application. The account creation and sign in is handled with Google Firebase and Firestore API. After either one creates an account, they will be able to use their credentials to sign in. Users and vendors will have two different views. Users will be taken to a screen showing a list of their favorite food trucks. In addition, they will have access to a map with search functionality and their account settings and information. Meanwhile, vendors will be taken to a dashboard that contains their weekly schedule, basic information, location, and pictures of the menu. However, both users and vendors data are stored on Google Firestore.
+The application will be used by two types of users, customer and vendor. Both are required to create an account, which will allow them to access functionalities of application. The account creation and sign in is handled with Google Firebase and Firestore API. After either one creates an account, they will be able to use their credentials to sign in. Users and vendors will have two different views. Users will be taken to a screen showing a list of their favorite food trucks. In addition, they will have access to a map with search functionality and their account settings and information. Meanwhile, vendors will be taken to a dashboard that contains their weekly schedule, basic information, location, and pictures of the menu. However, both users and vendors data are stored on Google Firestore.
 
 
 ### 1.3 Definitions, Acronyms, and Abbreviations     
-As described earlier, there are two types of users: customer and vendor. Throughout the documentation, the word vendor and food truck will be used interchangeably.
+As described earlier, there are two types of users: customer and vendor. Throughout the documentation, the word vendor and food truck will be used interchangeably as a vendor must own a food truck. 
 
 ### 1.4 Overview
 The wiki provides the description of the application's scope. The descriptions are sectioned to help
@@ -38,8 +38,8 @@ This component is crucial as it handles the authentication of the client and use
 #### 2.1.3 The Database
 The database used for this project is Google Cloud Firestore, which is a NoSQL database. The database contains data such as users and vendors information, user’s favorite food trucks, vendor’s week schedule, vendor’s food menus, and vendor’s locations coordinates. Data is queried directly by the client and to protect the documents from being tampered by users. Each collection is protected by its own rules to protect the documents. Thus, customers and vendors can only modify their data.  
 
-An example of the Users collection:
-* Users
+An example of the Customers collection:
+* Customers
   * 2te3eFdhGeY2WP3ipTqw
     * email: [bobthebuilder@email.com](#)
     * favorites: [{truck_id: 43545454, truck_name: Buck Wild Wings}]
@@ -79,6 +79,8 @@ An example of the Trucks collection:
     * profile_img: ./img12.jpg
     * rating: 4.3
     * total_reviews: 5
+    * type: vendor
+
 
 An example of the Reviews collection:
 * Reviews
@@ -97,7 +99,7 @@ An example of the Menus collection:
     * truck_id:
 
 ### 2.2 Users
-This application has two types of user. One is the user that interact with the client application to performs searching, rating, saving, and requesting food trucks. The second type of user is a vendor. Vendor will use the application to update their weekly hours and location, add/modify their menu, upload photos of their food, and reply to user's review.
+This application has two types of user. One is the customer that interact with the client application to performs searching food trucks. The second type of user is a vendor. Vendor will use the application to update their closing time, location, add/modify their menu, upload photos of their food.
 
 ## 3. Requirements
 ### 3.1 UI Requirements
@@ -224,7 +226,23 @@ This application has two types of user. One is the user that interact with the c
   **Description:**  Vendors will be able to edit their foods info: Name, Price, Description, and Image  
   **Dependency:**  FR17  
 
-### 3.3 Non-Functional Requirements
+### 3.3 Non-Functional Requirements  
+
+* **3.3.1:** Responsiveness  
+  **Description:** No action should take longer than 4 second to process  
+  **Rational:** Allows for a smoother user experience  
+
+* **3.3.2:** Authentication  
+  **Description:** User information such as emails and passwords must be validated when registering  
+  **Rational:** Allows for a smoother user experience  
+
+* **3.3.3:** Authorization  
+  **Description:** Customers and Vendors will be interacting with two different versions of the app to ensure they each have the authorization to access/modify their own data  
+  **Rational:** keeps user data safe by checking who can modify it  
+
+* **3.3.1:** IOS Compatibility    
+  **Description:** IOS users should be a able to utilize this app as long as they have the newest version of IOS installed   
+  **Rational:** Allows users to download/install the application   
 
 ## 4. Prioritization
 
@@ -237,10 +255,9 @@ This application has two types of user. One is the user that interact with the c
 | October 19    |  Redesign, Exploring Map Features, BackEnd    |
 | October 26    | User Sessions, Log Out Screen         |
 | November 2    | Vendor Landing Page       |
-| November 9    |  Review Foodtrucks                   |
+| November 9    | Food trucks info update                   |
 | November 16   | Implementing Menu                   |
 | November 23   | Finishing up on additional features                   |
-
 
 
 ## 5. Diagrams
