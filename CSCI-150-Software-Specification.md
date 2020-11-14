@@ -101,10 +101,50 @@ This application has two types of user. One is the user that interact with the c
 
 ## 3. Requirements
 ### 3.1 UI Requirements
-*Login page, create user/vendor page, user landing page, vendor landing page etc.
-ID:UIR1
-* **Login Window:**
 
+* **ID - FR1:** Login/Register/forgot Password page  
+  **Description:** page that allows a user to either log in, to create a new account as a vendor/Customer , or to recover a password   
+  **Dependency:** none  
+
+* **ID - FR2:** Customer Landing page  
+  **Description:** Customers that are signed in will be see a landing page with three sub pages: Map page, Customer Settings page, favorites page   
+  **Dependency:** FR1  
+
+* **ID - FR3:** Customer Map Page  
+  **Description:** Used to search for nearby food trucks  
+  **Dependency:**  FR2   
+
+* **ID - FR4:** Truck page  
+  **Description:** Page containing all of a particular Food Truck's information such as hours, location, menu, ability to add Truck to Customer's Favorites  
+  **Dependency:** FR2  
+
+* **ID - FR5:** Customer Settings Page  
+  **Description:** page containing information of the user, can be edited/modified if desired and the ability to logout of the app  
+  **Dependency:**  FR2  
+
+* **ID - FR6:** Customer Favorites Page  
+  **Description:** Page containing all of the Customer's favorite Food Trucks  
+  **Dependency:**  FR4  
+
+* **ID - FR7:** Food page  
+  **Description:** Page with the image, price, description of a particular food  
+  **Dependency:** FR2  
+
+* **ID - FR8:** Vendor Landing page  
+  **Description:** When Vendors login they will see a page with 2 tab pages: Vendor Settings page and Vendor Menu page  
+  **Dependency:**  FR1  
+
+* **ID - FR9:** Vendor Settings Page  
+  **Description:** Page where Vendors will be able to see/modify info related to their Food Truck: Open/Closed, Name, Location, Closing time and the ability to logout
+  **Dependency:** FR8
+
+* **ID - FR10:** Vendor Menu Page  
+  **Description:** Page where Vendors will be able to see/edit their menu food items with the attributes: food name, Price, Description, and add a picture of the food
+  **Dependency:** FR8
+
+### 3.2 Functional Requirements
+
+### 3.3 Non-Functional Requirements
 
 ## 4. Prioritization
 
