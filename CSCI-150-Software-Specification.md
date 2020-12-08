@@ -22,9 +22,6 @@ The application will be used by two types of users, customer and vendor. Both ar
 ### 1.3 Definitions, Acronyms, and Abbreviations     
 As described earlier, there are two types of users: customer and vendor. Throughout the documentation, the word vendor and food truck will be used interchangeably as a vendor must own a food truck. 
 
-### 1.4 Overview
-The wiki provides the description of the application's scope. The descriptions are sectioned to help
-
 ## 2. Description
 ### 2.1 Components
 The product is composed of three main components: client, authentication, and database.
