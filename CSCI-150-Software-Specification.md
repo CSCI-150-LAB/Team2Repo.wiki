@@ -248,16 +248,20 @@ This application has two types of user. One is the customer that interact with t
 
 |      Week     |         Deliverables               |
 | ------------- | ---------------------------------- |
-| September 21  | Sign Up/Sign In Screen and Firebase|
-| September 28  | Consumer Profile                   |
-| October 5     | Apple Map API                      |
-| October 12    | Tabs with Settings, Maps and Favorites |
-| October 19    |  Redesign, Exploring Map Features, BackEnd    |
-| October 26    | User Sessions, Log Out Screen         |
-| November 2    | Vendor Landing Page       |
-| November 9    | Food trucks info update                   |
-| November 16   | Implementing Menu                   |
-| November 23   | Finishing up on additional features                   |
+| September 7   | Planned Functionality and goals    |
+| September 14  | Decided Which Tools/ Processes to use|
+| September 21  | Connected Project with database |
+| September 28  | Sign Up/Sign In Screen and Firebase |
+| October 5     | Created signup based on user |
+| October 12    | Redirected users to different screens |
+| October 19    | Implemented basic map and user settings |
+| October 26    | Implemented basic vendor settings |
+| November 2    | Updated map to show nearby food trucks |
+| November 9    | Added Truck pages for customer to view  |
+| November 16   | Added Menu and menu items for vendor  |
+| November 23   | Added basic favorites interface |
+| November 30   | Added Phone call redirecting from app |
+| December 7    | Redesigned database info for storing menus and favorites |
 
 
 ## 5. Diagrams
