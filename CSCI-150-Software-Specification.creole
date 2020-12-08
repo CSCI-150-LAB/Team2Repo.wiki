@@ -265,4 +265,4 @@ This application has two types of user. One is the customer that interact with t
 
 
 ## 5. Diagrams
-
+{{https://drive.google.com/file/d/15tLcIyqHWcAtwCvit2DZwRkWXwZX9Fg2/view?usp=sharing|Class Diagram}}
