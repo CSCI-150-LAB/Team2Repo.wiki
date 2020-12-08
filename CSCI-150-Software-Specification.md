@@ -265,4 +265,5 @@ This application has two types of user. One is the customer that interact with t
 
 
 ## 5. Diagrams
+![Use Case Diagram](https://github.com/CSCI-150-LAB/Team2Repo/blob/master/Diagrams/Project%20Use%20Case%20Diagram.png)
 ![Class Diagram](https://github.com/CSCI-150-LAB/Team2Repo/blob/master/Diagrams/Project%20Class%20Diagram.png)
