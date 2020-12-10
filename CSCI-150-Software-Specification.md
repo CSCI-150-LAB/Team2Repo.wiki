@@ -227,17 +227,9 @@ This application has two types of user. One is the customer that interact with t
 
 * **3.3.1:** Responsiveness  
   **Description:** No action should take longer than 4 second to process  
-  **Rational:** Allows for a smoother user experience  
+  **Rational:** Allows for a smoother user experience   
 
-* **3.3.2:** Authentication  
-  **Description:** User information such as emails and passwords must be validated when registering  
-  **Rational:** Allows for a smoother user experience  
-
-* **3.3.3:** Authorization  
-  **Description:** Customers and Vendors will be interacting with two different versions of the app to ensure they each have the authorization to access/modify their own data  
-  **Rational:** keeps user data safe by checking who can modify it  
-
-* **3.3.1:** IOS Compatibility    
+* **3.3.2:** IOS Compatibility    
   **Description:** IOS users should be a able to utilize this app as long as they have the newest version of IOS installed   
   **Rational:** Allows users to download/install the application   
 
